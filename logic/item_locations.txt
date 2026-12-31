@@ -2059,7 +2059,7 @@ Stone Watcher Island - Lookout Platform - Destroy the Cannons:
 
 Islet of Steel - Interior:
   Need:
-    Bombs
+    (Bombs | Obscure 1) # Obscure: other nearby warships/cannons can hit and destroy the blocking warship
     & Can Play Wind's Requiem
   Original item: Triforce Chart 1
   Types: Other Chest
