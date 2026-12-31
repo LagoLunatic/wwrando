@@ -2059,8 +2059,7 @@ Stone Watcher Island - Lookout Platform - Destroy the Cannons:
 
 Islet of Steel - Interior:
   Need:
-    Bombs
-    & Can Play Wind's Requiem
+    Can Play Wind's Requiem
   Original item: Triforce Chart 1
   Types: Other Chest
   Paths:
